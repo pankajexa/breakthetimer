@@ -1,0 +1,4 @@
+/relayd
+/unlock
+*.local.json
+.env.local
