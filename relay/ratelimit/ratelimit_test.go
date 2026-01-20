@@ -21,6 +21,20 @@ func TestBurstThenRefill(t *testing.T) {
 	}
 }
 
+func TestClockBackwards(t *testing.T) {
+	l := New(1, 1)
+	t0 := time.Unix(1_700_000_000, 0)
+	if !l.Allow("c", t0) {
+		t.Fatal("first event should be allowed")
+	}
+	if l.Allow("c", t0.Add(-time.Hour)) {
+		t.Fatal("clock going backwards must not grant tokens")
+	}
+	if !l.Allow("c", t0.Add(-time.Hour+time.Second)) {
+		t.Fatal("should refill normally after the step")
+	}
+}
+
 func TestForget(t *testing.T) {
 	l := New(1, 1)
 	t0 := time.Unix(1_700_000_000, 0)

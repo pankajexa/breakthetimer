@@ -39,6 +39,11 @@ func (l *Limiter) Allow(key string, now time.Time) bool {
 		l.buckets[key] = b
 	}
 	elapsed := now.Sub(b.last).Seconds()
+	if elapsed < 0 {
+		// Wall clock stepped backwards (NTP). Don't refill, and don't let
+		// a negative elapsed drain the bucket either.
+		elapsed = 0
+	}
 	b.tokens += elapsed * l.perSecond
 	if b.tokens > l.burst {
 		b.tokens = l.burst
