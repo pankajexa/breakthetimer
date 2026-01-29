@@ -41,6 +41,19 @@ func TestOpenRejectsTamperedHeader(t *testing.T) {
 	}
 }
 
+// Nonces must never repeat for a given key.
+func TestNonceUnique(t *testing.T) {
+	s, _ := New(testKey(), 42)
+	seen := make(map[[NonceSize]byte]bool)
+	for i := 0; i < 100_000; i++ {
+		n := s.nextNonce()
+		if seen[n] {
+			t.Fatalf("nonce repeated after %d calls", i)
+		}
+		seen[n] = true
+	}
+}
+
 func TestNodePrefix(t *testing.T) {
 	a, _ := New(testKey(), 1)
 	b, _ := New(testKey(), 2)

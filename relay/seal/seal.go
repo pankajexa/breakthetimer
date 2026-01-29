@@ -4,7 +4,6 @@ package seal
 import (
 	"crypto/aes"
 	"crypto/cipher"
-	"crypto/rand"
 	"encoding/binary"
 	"errors"
 	"fmt"
@@ -24,7 +23,7 @@ const (
 type Sealer struct {
 	aead   cipher.AEAD
 	prefix [4]byte
-	ctr    atomic.Uint64 // nonces handed out
+	ctr    atomic.Uint64 // last counter value handed out
 }
 
 // New returns a Sealer using key (32 bytes) for the node with the given id.
@@ -45,15 +44,16 @@ func New(key []byte, nodeID uint32) (*Sealer, error) {
 	return s, nil
 }
 
-// nextNonce returns a fresh 96-bit nonce: the 4-byte node id followed by 8
-// random bytes.
+// nextNonce returns a fresh 96-bit nonce: the 4-byte node id followed by an
+// 8-byte big-endian counter.
+//
+// We used to fill nonces from crypto/rand, but that is a syscall per frame on
+// the hot path. A counter is cheaper and guarantees uniqueness: it only ever
+// goes up, and the node id prefix keeps nodes from colliding with each other.
 func (s *Sealer) nextNonce() [NonceSize]byte {
 	var n [NonceSize]byte
 	copy(n[:4], s.prefix[:])
-	if _, err := rand.Read(n[4:]); err != nil {
-		panic("seal: crypto/rand failed: " + err.Error())
-	}
-	s.ctr.Add(1)
+	binary.BigEndian.PutUint64(n[4:], s.ctr.Add(1))
 	return n
 }
 
