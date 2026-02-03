@@ -15,13 +15,15 @@ const (
 
 // Heartbeat is sent every config.Heartbeat interval.
 type Heartbeat struct {
-	Type   string `json:"type"`
-	Node   string `json:"node"`
-	Build  string `json:"build"`
-	Seq    uint64 `json:"seq"`
-	At     int64  `json:"at"`
-	Uptime int64  `json:"uptime_s"`
-	Status string `json:"status"`
+	Type   string   `json:"type"`
+	Node   string   `json:"node"`
+	Build  string   `json:"build"`
+	Motd   string   `json:"motd,omitempty"`
+	Seq    uint64   `json:"seq"`
+	At     int64    `json:"at"`
+	Uptime int64    `json:"uptime_s"`
+	Status string   `json:"status"`
+	Caps   []string `json:"caps,omitempty"`
 }
 
 // TimerEvent is forwarded from a candidate's timer app.

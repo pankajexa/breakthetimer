@@ -94,10 +94,12 @@ func (n *Node) Heartbeat() error {
 		Type:   msg.KindHeartbeat,
 		Node:   n.cfg.Node,
 		Build:  n.build,
+		Motd:   n.cfg.Motd,
 		Seq:    seq,
 		At:     now.Unix(),
 		Uptime: int64(now.Sub(n.started) / time.Second),
 		Status: n.status(),
+		Caps:   n.cfg.Caps,
 	}
 	size, err := n.send(hb)
 	if err != nil {
