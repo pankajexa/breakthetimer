@@ -22,6 +22,15 @@ timer app ──TLS──▶ LB ──TCP──▶ relayd ──sealed frames─
 | `relay/metrics`    | Counters                                            |
 | `relay/logx`       | Leveled key=value logs (local time, see `TZ`)       |
 
+## Frames
+
+See the package comment in `relay/wire/wire.go` for the byte layout. In
+short: an 8-byte header (magic `TK`, version, flags, node id), a 12-byte
+nonce, a 2-byte length, then the GCM output (ciphertext followed by the
+16-byte tag). The header is authenticated as additional data.
+
+Upstream, each frame is prefixed with its 4-byte big-endian length.
+
 ## Keys
 
 Every node shares one AES-256 key with HQ. It is injected into the node
