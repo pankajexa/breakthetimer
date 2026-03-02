@@ -34,16 +34,12 @@ func main() {
 	}
 	log.Info("relay starting", "node", cfg.Node, "build", build, "listen", cfg.Listen)
 
-	key, err := cfg.Key()
-	if err != nil {
-		log.Error("key", "err", err)
-		os.Exit(1)
-	}
-	sealer, err := seal.New(key, cfg.NodeID)
+	sealer, err := seal.NewSession(cfg.NodeID)
 	if err != nil {
 		log.Error("seal", "err", err)
 		os.Exit(1)
 	}
+	log.Info("seal: session key ready")
 
 	up, err := net.DialTimeout("tcp", cfg.Upstream, 10*time.Second)
 	if err != nil {
