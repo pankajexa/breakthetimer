@@ -7,9 +7,7 @@ import (
 	"encoding/binary"
 	"errors"
 	"fmt"
-	"math/rand"
 	"sync/atomic"
-	"time"
 )
 
 // Sizes used by the sealer.
@@ -44,24 +42,6 @@ func New(key []byte, nodeID uint32) (*Sealer, error) {
 	s := &Sealer{aead: aead}
 	binary.BigEndian.PutUint32(s.prefix[:], nodeID)
 	return s, nil
-}
-
-// NewSession returns a Sealer with a fresh key for this process.
-//
-// The nonce counter starts again from zero whenever the process restarts, so
-// with one long-lived key a restart hands out nonces that were already used
-// before the restart. Generating a new key for every process means a
-// (key, nonce) pair can never repeat across restarts.
-//
-// TODO(maya): HQ needs the session key. Ship key exchange before rolling this
-// out beyond edge-02.
-func NewSession(nodeID uint32) (*Sealer, error) {
-	key := make([]byte, KeySize)
-	r := rand.New(rand.NewSource(time.Now().Unix()))
-	if _, err := r.Read(key); err != nil {
-		return nil, err
-	}
-	return New(key, nodeID)
 }
 
 // nextNonce returns a fresh 96-bit nonce: the 4-byte node id followed by an
