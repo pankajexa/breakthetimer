@@ -6,7 +6,7 @@ graded.
 
 | Module | You'll be able to… | Time |
 |---|---|---|
-| [01 Setup](01-setup/README.md) | Run the tools, commit and push | 20 min |
+| [01 Setup](01-setup/README.md) | Run the tools and make your first commit | 20 min |
 | [02 Go basics](02-go-basics/README.md) | Read and write the Go in this repo, including JSON | 45 min |
 | [03 Bytes and formats](03-bytes-and-formats/README.md) | Pull fields out of a binary message by hand | 40 min |
 | [04 AES-GCM and nonces](04-aes-gcm-and-nonces/README.md) | Explain how AES-GCM encrypts, and the one rule it depends on | 60 min |

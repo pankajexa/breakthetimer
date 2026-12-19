@@ -21,8 +21,8 @@ A weekend challenge in four phases:
 Plan on **4–5 hours a day, and no more.** If you run out of time, stop and
 explain where you got to. That is a fine outcome.
 
-**Deadline: Monday 10 PM IST.** Submit by emailing your fork's URL (details in
-[`explain/`](../explain/README.md)).
+**Deadline: Monday 10 PM IST.** You submit by emailing your repo as a single
+file (details in [`explain/`](../explain/README.md)).
 
 ## You don't need to know Go or cryptography
 
@@ -57,14 +57,15 @@ code, make sure you could explain it to a friend.
 
 1. **Work alone.** Don't share answers or code with other candidates.
 2. **Go, standard library only** for your solutions.
-3. **Commit as you go** and push at least every hour. Don't squash or rewrite
-   history. We read it.
-4. **Be honest in your notes.** "I got stuck here, and this is what I tried" is
+3. **Commit as you go.** Don't squash or rewrite history. We read it.
+4. **Keep your work private.** Clone this repo; don't fork it. Never push your
+   work anywhere public.
+5. **Be honest in your notes.** "I got stuck here, and this is what I tried" is
    worth more than a solution you can't explain.
 
 ## Before you start
 
-- [ ] Fork this repo on GitHub and clone your fork.
+- [ ] Clone this repo (don't fork it).
 - [ ] Open the repo in your editor and your AI tool.
 - [ ] Go to [`learn/01-setup`](../learn/01-setup/README.md).
 

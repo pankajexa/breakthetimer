@@ -51,10 +51,18 @@ record.
 1. Copy [`SUBMISSION.template.md`](SUBMISSION.template.md) to `SUBMISSION.md`
    at the repo root and fill it in.
 2. Run `go run ./cmd/check` and fix anything it flags.
-3. Commit and push.
-4. By **Monday 10 PM IST**, email your fork's URL to **both**
+3. Commit everything: `git status` should say there's nothing to commit.
+4. Pack your whole repo, history included, into one file. Run this from the
+   repo root, with your name in the file name:
+   ```
+   git bundle create break-the-timer-yourname.bundle --all
+   git bundle verify break-the-timer-yourname.bundle
+   ```
+   The second command should say the bundle is okay.
+5. By **Monday 10 PM IST**, email the `.bundle` file to **both**
    vijaychand@exargen.com and pankajv@exargen.com, with the subject
-   `Break the Timer: <your name>`. Make sure your fork is public, or that
-   they can see it.
+   `Break the Timer: <your name>`. Put your recording link in the email too.
 
-Anything you push after the deadline won't be looked at.
+We open your bundle with `git clone`, so it must contain everything. Don't
+send a zip of your folder instead. Anything that arrives after the deadline
+won't be looked at.

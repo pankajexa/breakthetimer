@@ -11,11 +11,14 @@ tools working first, so you don't lose time to them later.
    ```
    go version
    ```
-2. **Fork this repo** on GitHub, then clone *your fork*:
+2. **Clone this repo.** Don't fork it: forks on GitHub are public, and your
+   work must stay private.
    ```
-   git clone https://github.com/<you>/<your-fork>.git
-   cd <your-fork>
+   git clone https://github.com/pankajexa/breakthetimer.git
+   cd breakthetimer
    ```
+   You'll work in this folder all weekend. If you want a backup, push it to a
+   **private** repo of your own. Never push it anywhere public.
 3. **Run the progress checker:**
    ```
    go run ./cmd/check
@@ -32,7 +35,6 @@ tools working first, so you don't lose time to them later.
    cp explain/NOTES.template.md NOTES.md
    git add NOTES.md
    git commit -m "start notes"
-   git push
    ```
 
 ## Git habits for this weekend
@@ -40,8 +42,10 @@ tools working first, so you don't lose time to them later.
 - Commit whenever something works, or when you're about to try something new.
 - Write commit messages a stranger could understand: `stage1: parse frames`,
   not `wip`.
-- Push at least every hour.
-- Never rewrite history (`git rebase`, `git push --force`). We read it.
+- Never rewrite history (no `git rebase`, `git commit --amend` or squashing).
+  We read it.
+- At the end you'll send us the whole repo, history included, as one file
+  (see `explain/`).
 
 ## Ask your AI
 
@@ -51,4 +55,4 @@ tools working first, so you don't lose time to them later.
 ## Checkpoint
 
 - `go run ./cmd/check` shows **Setup** as done.
-- You have pushed at least one commit to your fork.
+- You have made at least one commit of your own.

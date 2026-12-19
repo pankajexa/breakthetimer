@@ -2,7 +2,6 @@
 
 - **Name:**
 - **College and year:**
-- **Fork URL:**
 - **Recording:** <!-- link that works without signing in -->
 
 ## Answers

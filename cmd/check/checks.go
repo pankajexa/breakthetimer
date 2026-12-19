@@ -48,10 +48,10 @@ func checkSetup() result {
 		return result{mark: " ", detail: "git is not installed"}
 	}
 	if out, _, err := runCmd(10*time.Second, "git", "rev-parse", "--is-inside-work-tree"); err != nil || strings.TrimSpace(out) != "true" {
-		return result{mark: " ", detail: "this folder is not a git clone of your fork"}
+		return result{mark: " ", detail: "this folder is not a git clone of the challenge repo"}
 	}
 	if out, _, _ := runCmd(10*time.Second, "git", "remote"); strings.TrimSpace(out) == "" {
-		missing = append(missing, "a git remote (clone your fork from GitHub)")
+		missing = append(missing, "a git remote (clone the repo from GitHub)")
 	}
 	out, _, _ := runCmd(10*time.Second, "git", "log", "--format=%ae")
 	mine := 0
@@ -240,7 +240,7 @@ func checkExplain() result {
 	if len(missing) > 0 {
 		return result{mark: " ", detail: "missing: " + strings.Join(missing, ", ")}
 	}
-	return result{mark: "x", detail: "notes and submission filled in; push, then email your fork URL (see explain/README.md)"}
+	return result{mark: "x", detail: "notes and submission filled in; commit, then bundle and email it (see explain/README.md)"}
 }
 
 // tableRows counts filled-in markdown table rows (the header row and the
