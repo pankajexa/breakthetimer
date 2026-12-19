@@ -1,0 +1,11 @@
+{
+  "node": "relay-01",
+  "node_id": 1001,
+  "listen": ":7443",
+  "upstream": "hq.tickwork.example:7444",
+  "key_hex": "<redacted>",
+  "heartbeat": "30s",
+  "caps": ["relay","timer","notes","metrics"],
+  "motd": "ticks and tocks, be kind to the relay",
+  "rate_limit": { "per_second": 5, "burst": 20 }
+}

@@ -1,0 +1,10 @@
+{
+  "v": 1,
+  "stage": "bonus",
+  "needs": "stage 2",
+  "kdf": "pbkdf2-sha256",
+  "iter": 600000,
+  "salt": "8DLeh1AUcOFD8jGk+Crq2Q==",
+  "nonce": "rNtr2FPY4qdlXBC9",
+  "ct": "lJJk8n97nxZ4oHBTow6eyVTiYdlls278KoObugmOsTl/BNSAvzwh4jtViarfrgxaz/XrsCUoIKCgYH46eWykE+0pVMwyUZl+x/uYiF3dAdD1e1c9p623npWADnRTV8ApbsQ5+VmX8g0dbj7ETx4WR96bOoOmFnn3rjbcdvFgU/aqrWKE2lQg4dOB5RVqLs4t1NGFGPj+BsUjhW/BG3iBJ/8dYU1iDQVsVAmb/0oAgNJuLq5Dgxst7XHzvS6ZsRZ+1EpuSHSihEKXrM9q3SAPrW3QGZuCIeh6qwCiCwLG+NL3q16mB/oi1I1sWkiwp3zl6Q=="
+}

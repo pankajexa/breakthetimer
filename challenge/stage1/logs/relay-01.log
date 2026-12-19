@@ -1,0 +1,672 @@
+2026-02-09 07:58:04.231 INFO  relay starting node=relay-01 build=346f844 listen=:7443
+2026-02-09 07:58:34.261 INFO  hb sent seq=1 bytes=229
+2026-02-09 07:58:38.196 INFO  timer relayed candidate=c-5403 event=start bytes=107
+2026-02-09 07:58:52.446 INFO  timer relayed candidate=c-5851 event=start bytes=107
+2026-02-09 07:59:04.262 INFO  hb sent seq=2 bytes=229
+2026-02-09 07:59:34.269 INFO  hb sent seq=3 bytes=229
+2026-02-09 08:00:04.272 INFO  hb sent seq=4 bytes=230
+2026-02-09 08:00:34.249 INFO  hb sent seq=5 bytes=230
+2026-02-09 08:01:04.260 INFO  hb sent seq=6 bytes=230
+2026-02-09 08:01:05.749 INFO  timer relayed candidate=c-5895 event=start bytes=107
+2026-02-09 08:01:34.244 INFO  hb sent seq=7 bytes=230
+2026-02-09 08:01:38.268 INFO  timer relayed candidate=c-7387 event=start bytes=107
+2026-02-09 08:01:55.638 INFO  timer relayed candidate=c-6746 event=start bytes=107
+2026-02-09 08:02:04.249 INFO  hb sent seq=8 bytes=230
+2026-02-09 08:02:34.266 INFO  hb sent seq=9 bytes=230
+2026-02-09 08:03:04.260 INFO  hb sent seq=10 bytes=231
+2026-02-09 08:03:23.306 INFO  timer relayed candidate=c-7488 event=start bytes=107
+2026-02-09 08:03:34.242 INFO  hb sent seq=11 bytes=231
+2026-02-09 08:04:04.273 INFO  hb sent seq=12 bytes=231
+2026-02-09 08:04:34.260 INFO  hb sent seq=13 bytes=231
+2026-02-09 08:04:34.373 INFO  timer relayed candidate=c-7642 event=start bytes=107
+2026-02-09 08:05:04.270 INFO  hb sent seq=14 bytes=231
+2026-02-09 08:05:34.251 INFO  hb sent seq=15 bytes=231
+2026-02-09 08:06:04.272 INFO  hb sent seq=16 bytes=231
+2026-02-09 08:06:10.060 INFO  timer relayed candidate=c-5214 event=start bytes=107
+2026-02-09 08:06:11.731 INFO  timer relayed candidate=c-5895 event=complete bytes=130
+2026-02-09 08:06:34.243 INFO  hb sent seq=17 bytes=231
+2026-02-09 08:07:04.269 INFO  hb sent seq=18 bytes=231
+2026-02-09 08:07:34.256 INFO  hb sent seq=19 bytes=231
+2026-02-09 08:08:04.273 INFO  hb sent seq=20 bytes=231
+2026-02-09 08:08:27.025 INFO  timer relayed candidate=c-8586 event=start bytes=107
+2026-02-09 08:08:34.248 INFO  hb sent seq=21 bytes=231
+2026-02-09 08:08:49.134 INFO  timer relayed candidate=c-1112 event=start bytes=107
+2026-02-09 08:09:04.252 INFO  hb sent seq=22 bytes=231
+2026-02-09 08:09:20.620 INFO  timer relayed candidate=c-2817 event=start bytes=107
+2026-02-09 08:09:26.472 INFO  timer relayed candidate=c-5403 event=complete bytes=130
+2026-02-09 08:09:34.266 INFO  hb sent seq=23 bytes=231
+2026-02-09 08:10:04.269 INFO  hb sent seq=24 bytes=231
+2026-02-09 08:10:34.270 INFO  hb sent seq=25 bytes=231
+2026-02-09 08:11:04.262 INFO  hb sent seq=26 bytes=231
+2026-02-09 08:11:34.272 INFO  hb sent seq=27 bytes=231
+2026-02-09 08:11:38.273 INFO  timer relayed candidate=c-7335 event=start bytes=107
+2026-02-09 08:12:04.272 INFO  hb sent seq=28 bytes=231
+2026-02-09 08:12:34.266 INFO  hb sent seq=29 bytes=231
+2026-02-09 08:12:54.718 INFO  timer relayed candidate=c-6412 event=start bytes=107
+2026-02-09 08:13:04.247 INFO  hb sent seq=30 bytes=231
+2026-02-09 08:13:15.786 INFO  timer relayed candidate=c-7387 event=complete bytes=130
+2026-02-09 08:13:34.257 INFO  hb sent seq=31 bytes=231
+2026-02-09 08:14:03.620 INFO  timer relayed candidate=c-5685 event=start bytes=107
+2026-02-09 08:14:04.269 INFO  hb sent seq=32 bytes=231
+2026-02-09 08:14:34.249 INFO  hb sent seq=33 bytes=231
+2026-02-09 08:15:04.246 INFO  hb sent seq=34 bytes=232
+2026-02-09 08:15:34.267 INFO  hb sent seq=35 bytes=232
+2026-02-09 08:15:43.024 INFO  timer relayed candidate=c-7236 event=start bytes=107
+2026-02-09 08:16:04.254 INFO  hb sent seq=36 bytes=232
+2026-02-09 08:16:11.640 INFO  timer relayed candidate=c-5648 event=start bytes=107
+2026-02-09 08:16:34.273 INFO  hb sent seq=37 bytes=232
+2026-02-09 08:17:04.250 INFO  hb sent seq=38 bytes=232
+2026-02-09 08:17:34.241 INFO  hb sent seq=39 bytes=232
+2026-02-09 08:17:55.353 INFO  timer relayed candidate=c-5895 event=start bytes=107
+2026-02-09 08:18:04.257 INFO  hb sent seq=40 bytes=232
+2026-02-09 08:18:34.254 INFO  hb sent seq=41 bytes=232
+2026-02-09 08:19:04.265 INFO  hb sent seq=42 bytes=232
+2026-02-09 08:19:13.882 INFO  timer relayed candidate=c-3986 event=start bytes=107
+2026-02-09 08:19:34.264 INFO  hb sent seq=43 bytes=232
+2026-02-09 08:20:04.242 INFO  hb sent seq=44 bytes=232
+2026-02-09 08:20:13.786 INFO  timer relayed candidate=c-5851 event=complete bytes=131
+2026-02-09 08:20:34.239 INFO  hb sent seq=45 bytes=232
+2026-02-09 08:20:35.192 INFO  timer relayed candidate=c-9756 event=start bytes=107
+2026-02-09 08:21:04.249 INFO  hb sent seq=46 bytes=232
+2026-02-09 08:21:16.502 INFO  timer relayed candidate=c-1943 event=start bytes=107
+2026-02-09 08:21:34.261 INFO  hb sent seq=47 bytes=232
+2026-02-09 08:21:39.324 INFO  timer relayed candidate=c-1328 event=start bytes=107
+2026-02-09 08:22:04.260 INFO  hb sent seq=48 bytes=232
+2026-02-09 08:22:34.240 INFO  hb sent seq=49 bytes=232
+2026-02-09 08:22:58.363 INFO  timer relayed candidate=c-5112 event=start bytes=107
+2026-02-09 08:23:04.246 INFO  hb sent seq=50 bytes=232
+2026-02-09 08:23:34.261 INFO  hb sent seq=51 bytes=232
+2026-02-09 08:23:39.300 INFO  timer relayed candidate=c-4448 event=start bytes=107
+2026-02-09 08:24:04.247 INFO  hb sent seq=52 bytes=232
+2026-02-09 08:24:34.271 INFO  hb sent seq=53 bytes=232
+2026-02-09 08:25:04.265 INFO  hb sent seq=54 bytes=232
+2026-02-09 08:25:34.272 INFO  hb sent seq=55 bytes=232
+2026-02-09 08:26:04.250 INFO  hb sent seq=56 bytes=232
+2026-02-09 08:26:34.242 INFO  hb sent seq=57 bytes=232
+2026-02-09 08:27:04.272 INFO  hb sent seq=58 bytes=232
+2026-02-09 08:27:34.260 INFO  hb sent seq=59 bytes=232
+2026-02-09 08:27:52.223 INFO  timer relayed candidate=c-7642 event=complete bytes=131
+2026-02-09 08:28:04.259 INFO  hb sent seq=60 bytes=232
+2026-02-09 08:28:34.248 INFO  hb sent seq=61 bytes=232
+2026-02-09 08:29:04.267 INFO  hb sent seq=62 bytes=232
+2026-02-09 08:29:34.264 INFO  hb sent seq=63 bytes=232
+2026-02-09 08:30:04.253 INFO  hb sent seq=64 bytes=232
+2026-02-09 08:30:34.259 INFO  hb sent seq=65 bytes=232
+2026-02-09 08:31:04.264 INFO  hb sent seq=66 bytes=232
+2026-02-09 08:31:12.482 INFO  timer relayed candidate=c-1328 event=complete bytes=130
+2026-02-09 08:31:26.445 INFO  timer relayed candidate=c-5403 event=start bytes=107
+2026-02-09 08:31:34.255 INFO  hb sent seq=67 bytes=232
+2026-02-09 08:32:04.269 INFO  hb sent seq=68 bytes=232
+2026-02-09 08:32:26.106 INFO  timer relayed candidate=c-7050 event=start bytes=107
+2026-02-09 08:32:34.246 INFO  hb sent seq=69 bytes=232
+2026-02-09 08:33:04.256 INFO  hb sent seq=70 bytes=232
+2026-02-09 08:33:34.248 INFO  hb sent seq=71 bytes=232
+2026-02-09 08:34:04.242 INFO  hb sent seq=72 bytes=232
+2026-02-09 08:34:34.244 INFO  hb sent seq=73 bytes=232
+2026-02-09 08:34:50.343 INFO  timer relayed candidate=c-8558 event=start bytes=107
+2026-02-09 08:35:04.259 INFO  hb sent seq=74 bytes=232
+2026-02-09 08:35:34.262 INFO  hb sent seq=75 bytes=232
+2026-02-09 08:35:34.515 INFO  timer relayed candidate=c-8586 event=complete bytes=131
+2026-02-09 08:36:04.266 INFO  hb sent seq=76 bytes=232
+2026-02-09 08:36:34.248 INFO  hb sent seq=77 bytes=232
+2026-02-09 08:37:04.248 INFO  hb sent seq=78 bytes=232
+2026-02-09 08:37:34.261 INFO  hb sent seq=79 bytes=232
+2026-02-09 08:38:04.267 INFO  hb sent seq=80 bytes=232
+2026-02-09 08:38:08.678 INFO  timer relayed candidate=c-2817 event=complete bytes=131
+2026-02-09 08:38:34.266 INFO  hb sent seq=81 bytes=232
+2026-02-09 08:39:04.266 INFO  hb sent seq=82 bytes=232
+2026-02-09 08:39:29.385 INFO  timer relayed candidate=c-5112 event=complete bytes=130
+2026-02-09 08:39:34.272 INFO  hb sent seq=83 bytes=232
+2026-02-09 08:40:04.266 INFO  hb sent seq=84 bytes=232
+2026-02-09 08:40:34.270 INFO  hb sent seq=85 bytes=232
+2026-02-09 08:41:04.253 INFO  hb sent seq=86 bytes=232
+2026-02-09 08:41:34.244 INFO  hb sent seq=87 bytes=232
+2026-02-09 08:42:04.246 INFO  hb sent seq=88 bytes=232
+2026-02-09 08:42:34.251 INFO  hb sent seq=89 bytes=232
+2026-02-09 08:43:04.258 INFO  hb sent seq=90 bytes=232
+2026-02-09 08:43:34.257 INFO  hb sent seq=91 bytes=232
+2026-02-09 08:44:04.250 INFO  hb sent seq=92 bytes=232
+2026-02-09 08:44:34.259 INFO  hb sent seq=93 bytes=232
+2026-02-09 08:45:04.253 INFO  hb sent seq=94 bytes=232
+2026-02-09 08:45:34.258 INFO  hb sent seq=95 bytes=232
+2026-02-09 08:46:04.272 INFO  hb sent seq=96 bytes=232
+2026-02-09 08:46:10.460 INFO  timer relayed candidate=c-6412 event=complete bytes=131
+2026-02-09 08:46:34.252 INFO  hb sent seq=97 bytes=232
+2026-02-09 08:47:04.246 INFO  hb sent seq=98 bytes=232
+2026-02-09 08:47:12.406 INFO  note relayed from=ops to=all bytes=188
+2026-02-09 08:47:34.265 INFO  hb sent seq=99 bytes=232
+2026-02-09 08:47:46.815 INFO  timer relayed candidate=c-9835 event=start bytes=107
+2026-02-09 08:48:04.253 INFO  hb sent seq=100 bytes=233
+2026-02-09 08:48:34.268 INFO  hb sent seq=101 bytes=233
+2026-02-09 08:49:04.267 INFO  hb sent seq=102 bytes=233
+2026-02-09 08:49:34.258 INFO  hb sent seq=103 bytes=233
+2026-02-09 08:49:35.947 INFO  timer relayed candidate=c-6412 event=start bytes=107
+2026-02-09 08:50:04.264 INFO  hb sent seq=104 bytes=233
+2026-02-09 08:50:34.242 INFO  hb sent seq=105 bytes=233
+2026-02-09 08:50:52.556 INFO  timer relayed candidate=c-1112 event=complete bytes=131
+2026-02-09 08:51:04.253 INFO  hb sent seq=106 bytes=233
+2026-02-09 08:51:23.064 INFO  timer relayed candidate=c-1112 event=start bytes=107
+2026-02-09 08:51:34.261 INFO  hb sent seq=107 bytes=233
+2026-02-09 08:52:03.975 INFO  timer relayed candidate=c-5214 event=complete bytes=131
+2026-02-09 08:52:04.246 INFO  hb sent seq=108 bytes=233
+2026-02-09 08:52:14.112 INFO  timer relayed candidate=c-7335 event=complete bytes=131
+2026-02-09 08:52:34.259 INFO  hb sent seq=109 bytes=233
+2026-02-09 08:53:04.258 INFO  hb sent seq=110 bytes=233
+2026-02-09 08:53:34.243 INFO  hb sent seq=111 bytes=233
+2026-02-09 08:53:43.720 INFO  timer relayed candidate=c-2759 event=start bytes=107
+2026-02-09 08:53:49.971 INFO  timer relayed candidate=c-7236 event=complete bytes=131
+2026-02-09 08:54:04.263 INFO  hb sent seq=112 bytes=233
+2026-02-09 08:54:34.257 INFO  hb sent seq=113 bytes=233
+2026-02-09 08:55:04.242 INFO  hb sent seq=114 bytes=233
+2026-02-09 08:55:34.260 INFO  hb sent seq=115 bytes=233
+2026-02-09 08:56:04.266 INFO  hb sent seq=116 bytes=233
+2026-02-09 08:56:34.241 INFO  hb sent seq=117 bytes=233
+2026-02-09 08:56:41.757 INFO  timer relayed candidate=c-1328 event=start bytes=107
+2026-02-09 08:57:04.270 INFO  hb sent seq=118 bytes=233
+2026-02-09 08:57:11.506 INFO  timer relayed candidate=c-5403 event=complete bytes=131
+2026-02-09 08:57:34.243 INFO  hb sent seq=119 bytes=233
+2026-02-09 08:58:04.249 INFO  hb sent seq=120 bytes=233
+2026-02-09 08:58:23.569 INFO  timer relayed candidate=c-7050 event=complete bytes=131
+2026-02-09 08:58:34.269 INFO  hb sent seq=121 bytes=233
+2026-02-09 08:59:04.239 INFO  hb sent seq=122 bytes=233
+2026-02-09 08:59:34.244 INFO  hb sent seq=123 bytes=233
+2026-02-09 09:00:04.261 INFO  hb sent seq=124 bytes=233
+2026-02-09 09:00:34.273 INFO  hb sent seq=125 bytes=233
+2026-02-09 09:00:37.320 INFO  timer relayed candidate=c-2817 event=start bytes=107
+2026-02-09 09:01:04.273 INFO  hb sent seq=126 bytes=233
+2026-02-09 09:01:34.255 INFO  hb sent seq=127 bytes=233
+2026-02-09 09:01:55.508 INFO  timer relayed candidate=c-6412 event=complete bytes=130
+2026-02-09 09:02:04.254 INFO  hb sent seq=128 bytes=233
+2026-02-09 09:02:34.244 INFO  hb sent seq=129 bytes=233
+2026-02-09 09:03:04.263 INFO  hb sent seq=130 bytes=233
+2026-02-09 09:03:34.269 INFO  hb sent seq=131 bytes=233
+2026-02-09 09:03:42.099 INFO  timer relayed candidate=c-5214 event=start bytes=107
+2026-02-09 09:04:04.249 INFO  hb sent seq=132 bytes=233
+2026-02-09 09:04:34.268 INFO  hb sent seq=133 bytes=233
+2026-02-09 09:04:47.895 INFO  timer relayed candidate=c-6746 event=complete bytes=131
+2026-02-09 09:05:04.272 INFO  hb sent seq=134 bytes=233
+2026-02-09 09:05:34.245 INFO  hb sent seq=135 bytes=233
+2026-02-09 09:06:04.273 INFO  hb sent seq=136 bytes=233
+2026-02-09 09:06:34.244 INFO  hb sent seq=137 bytes=233
+2026-02-09 09:06:49.813 INFO  timer relayed candidate=c-6974 event=start bytes=107
+2026-02-09 09:07:04.260 INFO  hb sent seq=138 bytes=233
+2026-02-09 09:07:34.261 INFO  hb sent seq=139 bytes=233
+2026-02-09 09:08:04.241 INFO  hb sent seq=140 bytes=233
+2026-02-09 09:08:34.267 INFO  hb sent seq=141 bytes=233
+2026-02-09 09:09:04.264 INFO  hb sent seq=142 bytes=233
+2026-02-09 09:09:34.243 INFO  hb sent seq=143 bytes=233
+2026-02-09 09:10:04.252 INFO  hb sent seq=144 bytes=233
+2026-02-09 09:10:11.822 INFO  timer relayed candidate=c-9756 event=complete bytes=131
+2026-02-09 09:10:34.264 INFO  hb sent seq=145 bytes=233
+2026-02-09 09:11:04.258 INFO  hb sent seq=146 bytes=233
+2026-02-09 09:11:22.523 INFO  timer relayed candidate=c-5107 event=start bytes=107
+2026-02-09 09:11:34.250 INFO  hb sent seq=147 bytes=233
+2026-02-09 09:12:04.256 INFO  hb sent seq=148 bytes=233
+2026-02-09 09:12:19.447 INFO  timer relayed candidate=c-5648 event=complete bytes=131
+2026-02-09 09:12:34.251 INFO  hb sent seq=149 bytes=233
+2026-02-09 09:13:04.258 INFO  hb sent seq=150 bytes=233
+2026-02-09 09:13:34.265 INFO  hb sent seq=151 bytes=233
+panic: runtime error: index out of range [4] with length 4
+
+goroutine 2297 [running]:
+breakthetimer/relay/server.(*Server).handle({0xc0001a2000, 0xc00012e0c0})
+	/build/relay/server/server.go:101 +0x4f1
+created by breakthetimer/relay/server.(*Server).ListenAndServe in goroutine 1
+	/build/relay/server/server.go:58 +0x1d8
+2026-02-09 09:13:41.118 INFO  relay starting node=relay-01 build=346f844 listen=:7443
+2026-02-09 09:14:11.158 INFO  hb sent seq=1 bytes=229
+2026-02-09 09:14:41.132 INFO  hb sent seq=2 bytes=229
+2026-02-09 09:14:46.142 INFO  timer relayed candidate=c-1001 event=start bytes=107
+2026-02-09 09:15:11.134 INFO  hb sent seq=3 bytes=229
+2026-02-09 09:15:27.864 INFO  timer relayed candidate=c-8679 event=start bytes=107
+2026-02-09 09:15:41.132 INFO  hb sent seq=4 bytes=230
+2026-02-09 09:16:11.146 INFO  hb sent seq=5 bytes=230
+2026-02-09 09:16:41.129 INFO  hb sent seq=6 bytes=230
+2026-02-09 09:17:11.159 INFO  hb sent seq=7 bytes=230
+2026-02-09 09:17:32.473 INFO  timer relayed candidate=c-7863 event=start bytes=107
+2026-02-09 09:17:41.145 INFO  hb sent seq=8 bytes=230
+2026-02-09 09:18:11.145 INFO  hb sent seq=9 bytes=230
+2026-02-09 09:18:41.143 INFO  hb sent seq=10 bytes=231
+2026-02-09 09:19:11.131 INFO  hb sent seq=11 bytes=231
+2026-02-09 09:19:41.142 INFO  hb sent seq=12 bytes=231
+2026-02-09 09:20:11.153 INFO  hb sent seq=13 bytes=231
+2026-02-09 09:20:41.135 INFO  hb sent seq=14 bytes=231
+2026-02-09 09:21:11.135 INFO  hb sent seq=15 bytes=231
+2026-02-09 09:21:41.138 INFO  hb sent seq=16 bytes=231
+2026-02-09 09:21:58.253 INFO  timer relayed candidate=c-2951 event=start bytes=107
+2026-02-09 09:22:11.126 INFO  hb sent seq=17 bytes=231
+2026-02-09 09:22:30.153 INFO  timer relayed candidate=c-5192 event=start bytes=107
+2026-02-09 09:22:35.583 INFO  timer relayed candidate=c-6029 event=start bytes=107
+2026-02-09 09:22:41.148 INFO  hb sent seq=18 bytes=231
+2026-02-09 09:23:11.159 INFO  hb sent seq=19 bytes=231
+2026-02-09 09:23:41.135 INFO  hb sent seq=20 bytes=231
+2026-02-09 09:23:42.451 INFO  timer relayed candidate=c-2681 event=start bytes=107
+2026-02-09 09:24:11.149 INFO  hb sent seq=21 bytes=231
+2026-02-09 09:24:41.150 INFO  hb sent seq=22 bytes=231
+2026-02-09 09:25:11.135 INFO  hb sent seq=23 bytes=231
+2026-02-09 09:25:41.143 INFO  hb sent seq=24 bytes=231
+2026-02-09 09:26:11.151 INFO  hb sent seq=25 bytes=231
+2026-02-09 09:26:19.928 INFO  timer relayed candidate=c-6029 event=complete bytes=130
+2026-02-09 09:26:41.129 INFO  hb sent seq=26 bytes=231
+2026-02-09 09:27:11.143 INFO  hb sent seq=27 bytes=231
+2026-02-09 09:27:41.156 INFO  hb sent seq=28 bytes=231
+2026-02-09 09:28:11.130 INFO  hb sent seq=29 bytes=231
+2026-02-09 09:28:41.135 INFO  hb sent seq=30 bytes=231
+2026-02-09 09:29:11.129 INFO  hb sent seq=31 bytes=231
+2026-02-09 09:29:21.409 INFO  timer relayed candidate=c-7059 event=start bytes=107
+2026-02-09 09:29:41.151 INFO  hb sent seq=32 bytes=231
+2026-02-09 09:30:11.142 INFO  hb sent seq=33 bytes=231
+2026-02-09 09:30:41.148 INFO  hb sent seq=34 bytes=232
+2026-02-09 09:31:11.133 INFO  hb sent seq=35 bytes=232
+2026-02-09 09:31:41.128 INFO  hb sent seq=36 bytes=232
+2026-02-09 09:32:11.144 INFO  hb sent seq=37 bytes=232
+2026-02-09 09:32:41.138 INFO  hb sent seq=38 bytes=232
+2026-02-09 09:32:45.446 INFO  timer relayed candidate=c-9737 event=start bytes=107
+2026-02-09 09:33:11.126 INFO  hb sent seq=39 bytes=232
+2026-02-09 09:33:41.152 INFO  hb sent seq=40 bytes=232
+2026-02-09 09:34:11.129 INFO  hb sent seq=41 bytes=232
+2026-02-09 09:34:41.138 INFO  hb sent seq=42 bytes=232
+2026-02-09 09:35:11.130 INFO  hb sent seq=43 bytes=232
+2026-02-09 09:35:41.151 INFO  hb sent seq=44 bytes=232
+2026-02-09 09:35:58.877 INFO  timer relayed candidate=c-7863 event=complete bytes=131
+2026-02-09 09:36:11.160 INFO  hb sent seq=45 bytes=232
+2026-02-09 09:36:41.145 INFO  hb sent seq=46 bytes=232
+2026-02-09 09:37:11.126 INFO  hb sent seq=47 bytes=232
+2026-02-09 09:37:41.131 INFO  hb sent seq=48 bytes=232
+2026-02-09 09:38:11.152 INFO  hb sent seq=49 bytes=232
+2026-02-09 09:38:41.158 INFO  hb sent seq=50 bytes=232
+2026-02-09 09:38:47.554 INFO  timer relayed candidate=c-7120 event=start bytes=107
+2026-02-09 09:39:11.133 INFO  hb sent seq=51 bytes=232
+2026-02-09 09:39:41.142 INFO  hb sent seq=52 bytes=232
+2026-02-09 09:40:11.154 INFO  hb sent seq=53 bytes=232
+2026-02-09 09:40:41.138 INFO  hb sent seq=54 bytes=232
+2026-02-09 09:41:11.155 INFO  hb sent seq=55 bytes=232
+2026-02-09 09:41:14.230 INFO  timer relayed candidate=c-8679 event=complete bytes=131
+2026-02-09 09:41:23.570 INFO  timer relayed candidate=c-3457 event=start bytes=107
+2026-02-09 09:41:41.129 INFO  hb sent seq=56 bytes=232
+2026-02-09 09:42:11.152 INFO  hb sent seq=57 bytes=232
+2026-02-09 09:42:41.150 INFO  hb sent seq=58 bytes=232
+2026-02-09 09:43:04.869 INFO  timer relayed candidate=c-5079 event=start bytes=107
+2026-02-09 09:43:11.147 INFO  hb sent seq=59 bytes=232
+2026-02-09 09:43:38.690 INFO  timer relayed candidate=c-7766 event=start bytes=107
+2026-02-09 09:43:41.138 INFO  hb sent seq=60 bytes=232
+2026-02-09 09:43:54.764 INFO  timer relayed candidate=c-6029 event=start bytes=107
+2026-02-09 09:44:11.141 INFO  hb sent seq=61 bytes=232
+2026-02-09 09:44:30.012 INFO  timer relayed candidate=c-5079 event=complete bytes=129
+2026-02-09 09:44:41.147 INFO  hb sent seq=62 bytes=232
+2026-02-09 09:44:56.614 INFO  timer relayed candidate=c-4082 event=start bytes=107
+2026-02-09 09:45:11.142 INFO  hb sent seq=63 bytes=232
+2026-02-09 09:45:41.131 INFO  hb sent seq=64 bytes=232
+2026-02-09 09:46:11.135 INFO  hb sent seq=65 bytes=232
+2026-02-09 09:46:41.150 INFO  hb sent seq=66 bytes=232
+2026-02-09 09:47:11.126 INFO  hb sent seq=67 bytes=232
+2026-02-09 09:47:41.133 INFO  hb sent seq=68 bytes=232
+2026-02-09 09:48:11.145 INFO  hb sent seq=69 bytes=232
+2026-02-09 09:48:41.155 INFO  hb sent seq=70 bytes=232
+2026-02-09 09:49:11.160 INFO  hb sent seq=71 bytes=232
+2026-02-09 09:49:41.155 INFO  hb sent seq=72 bytes=232
+2026-02-09 09:49:47.919 INFO  timer relayed candidate=c-8914 event=start bytes=107
+2026-02-09 09:50:11.160 INFO  hb sent seq=73 bytes=232
+2026-02-09 09:50:34.695 INFO  timer relayed candidate=c-2873 event=start bytes=107
+2026-02-09 09:50:41.148 INFO  hb sent seq=74 bytes=232
+2026-02-09 09:51:11.157 INFO  hb sent seq=75 bytes=232
+2026-02-09 09:51:26.513 INFO  timer relayed candidate=c-7006 event=start bytes=107
+2026-02-09 09:51:41.130 INFO  hb sent seq=76 bytes=232
+2026-02-09 09:52:11.126 INFO  hb sent seq=77 bytes=232
+2026-02-09 09:52:13.307 INFO  timer relayed candidate=c-4082 event=complete bytes=130
+2026-02-09 09:52:41.158 INFO  hb sent seq=78 bytes=232
+2026-02-09 09:53:11.136 INFO  hb sent seq=79 bytes=232
+2026-02-09 09:53:41.142 INFO  hb sent seq=80 bytes=232
+2026-02-09 09:54:11.145 INFO  hb sent seq=81 bytes=232
+2026-02-09 09:54:41.139 INFO  hb sent seq=82 bytes=232
+2026-02-09 09:55:05.093 INFO  timer relayed candidate=c-3074 event=start bytes=107
+2026-02-09 09:55:11.147 INFO  hb sent seq=83 bytes=232
+2026-02-09 09:55:41.131 INFO  hb sent seq=84 bytes=232
+2026-02-09 09:56:11.154 INFO  hb sent seq=85 bytes=232
+2026-02-09 09:56:41.137 INFO  hb sent seq=86 bytes=232
+2026-02-09 09:57:11.142 INFO  hb sent seq=87 bytes=232
+2026-02-09 09:57:41.150 INFO  hb sent seq=88 bytes=232
+2026-02-09 09:57:46.646 INFO  timer relayed candidate=c-3570 event=start bytes=107
+2026-02-09 09:58:11.134 INFO  hb sent seq=89 bytes=232
+2026-02-09 09:58:41.160 INFO  hb sent seq=90 bytes=232
+2026-02-09 09:59:03.413 INFO  timer relayed candidate=c-7838 event=start bytes=107
+2026-02-09 09:59:11.152 INFO  hb sent seq=91 bytes=232
+2026-02-09 09:59:35.502 INFO  timer relayed candidate=c-7766 event=complete bytes=130
+2026-02-09 09:59:41.140 INFO  hb sent seq=92 bytes=232
+2026-02-09 10:00:11.138 INFO  hb sent seq=93 bytes=232
+2026-02-09 10:00:41.155 INFO  hb sent seq=94 bytes=232
+2026-02-09 10:00:45.078 INFO  timer relayed candidate=c-2681 event=complete bytes=131
+2026-02-09 10:01:11.139 INFO  hb sent seq=95 bytes=232
+2026-02-09 10:01:41.160 INFO  hb sent seq=96 bytes=232
+2026-02-09 10:01:48.022 INFO  timer relayed candidate=c-5079 event=start bytes=107
+2026-02-09 10:02:11.156 INFO  hb sent seq=97 bytes=232
+2026-02-09 10:02:12.856 INFO  note relayed from=ops to=all bytes=151
+2026-02-09 10:02:41.131 INFO  hb sent seq=98 bytes=232
+2026-02-09 10:03:11.127 INFO  hb sent seq=99 bytes=232
+2026-02-09 10:03:28.021 INFO  timer relayed candidate=c-8893 event=start bytes=107
+2026-02-09 10:03:41.032 INFO  timer relayed candidate=c-4082 event=start bytes=107
+2026-02-09 10:03:41.135 INFO  hb sent seq=100 bytes=233
+2026-02-09 10:04:11.144 INFO  hb sent seq=101 bytes=233
+2026-02-09 10:04:13.623 INFO  timer relayed candidate=c-3296 event=start bytes=107
+2026-02-09 10:04:34.503 INFO  timer relayed candidate=c-7059 event=complete bytes=131
+2026-02-09 10:04:41.148 INFO  hb sent seq=102 bytes=233
+2026-02-09 10:05:11.158 INFO  hb sent seq=103 bytes=233
+2026-02-09 10:05:41.152 INFO  hb sent seq=104 bytes=233
+2026-02-09 10:06:11.131 INFO  hb sent seq=105 bytes=233
+2026-02-09 10:06:41.141 INFO  hb sent seq=106 bytes=233
+2026-02-09 10:06:54.338 INFO  timer relayed candidate=c-7041 event=start bytes=107
+2026-02-09 10:07:06.321 INFO  timer relayed candidate=c-2873 event=complete bytes=130
+2026-02-09 10:07:11.154 INFO  hb sent seq=107 bytes=233
+2026-02-09 10:07:21.167 INFO  timer relayed candidate=c-8893 event=complete bytes=130
+2026-02-09 10:07:41.134 INFO  hb sent seq=108 bytes=233
+2026-02-09 10:08:11.160 INFO  hb sent seq=109 bytes=233
+2026-02-09 10:08:36.678 INFO  timer relayed candidate=c-9737 event=complete bytes=131
+2026-02-09 10:08:41.134 INFO  hb sent seq=110 bytes=233
+2026-02-09 10:09:11.133 INFO  hb sent seq=111 bytes=233
+2026-02-09 10:09:41.142 INFO  hb sent seq=112 bytes=233
+2026-02-09 10:10:04.440 INFO  timer relayed candidate=c-5597 event=start bytes=107
+2026-02-09 10:10:11.147 INFO  hb sent seq=113 bytes=233
+2026-02-09 10:10:41.149 INFO  hb sent seq=114 bytes=233
+2026-02-09 10:11:04.604 INFO  timer relayed candidate=c-7006 event=complete bytes=131
+2026-02-09 10:11:11.138 INFO  hb sent seq=115 bytes=233
+2026-02-09 10:11:15.229 INFO  timer relayed candidate=c-2951 event=complete bytes=131
+2026-02-09 10:11:41.147 INFO  hb sent seq=116 bytes=233
+2026-02-09 10:12:11.128 INFO  hb sent seq=117 bytes=233
+2026-02-09 10:12:41.138 INFO  hb sent seq=118 bytes=233
+2026-02-09 10:13:11.146 INFO  hb sent seq=119 bytes=233
+2026-02-09 10:13:41.129 INFO  hb sent seq=120 bytes=233
+2026-02-09 10:14:11.160 INFO  hb sent seq=121 bytes=233
+2026-02-09 10:14:41.126 INFO  hb sent seq=122 bytes=233
+2026-02-09 10:15:11.153 INFO  hb sent seq=123 bytes=233
+2026-02-09 10:15:30.163 INFO  timer relayed candidate=c-7766 event=start bytes=107
+2026-02-09 10:15:41.136 INFO  hb sent seq=124 bytes=233
+2026-02-09 10:16:11.159 INFO  hb sent seq=125 bytes=233
+2026-02-09 10:16:39.295 INFO  timer relayed candidate=c-7838 event=complete bytes=131
+2026-02-09 10:16:41.159 INFO  hb sent seq=126 bytes=233
+2026-02-09 10:17:11.139 INFO  hb sent seq=127 bytes=233
+2026-02-09 10:17:41.148 INFO  hb sent seq=128 bytes=233
+2026-02-09 10:18:11.154 INFO  hb sent seq=129 bytes=233
+2026-02-09 10:18:12.224 INFO  timer relayed candidate=c-7006 event=start bytes=107
+2026-02-09 10:18:22.047 INFO  timer relayed candidate=c-2114 event=start bytes=107
+2026-02-09 10:18:41.160 INFO  hb sent seq=130 bytes=233
+2026-02-09 10:19:11.142 INFO  hb sent seq=131 bytes=233
+2026-02-09 10:19:41.154 INFO  hb sent seq=132 bytes=233
+2026-02-09 10:20:11.146 INFO  hb sent seq=133 bytes=233
+2026-02-09 10:20:41.154 INFO  hb sent seq=134 bytes=233
+2026-02-09 10:20:43.322 INFO  timer relayed candidate=c-2873 event=start bytes=107
+2026-02-09 10:21:11.160 INFO  hb sent seq=135 bytes=233
+2026-02-09 10:21:41.135 INFO  hb sent seq=136 bytes=233
+2026-02-09 10:22:11.135 INFO  hb sent seq=137 bytes=233
+2026-02-09 10:22:41.139 INFO  hb sent seq=138 bytes=233
+2026-02-09 10:23:11.142 INFO  hb sent seq=139 bytes=233
+2026-02-09 10:23:20.671 INFO  timer relayed candidate=c-3252 event=start bytes=107
+2026-02-09 10:23:34.104 INFO  timer relayed candidate=c-7766 event=complete bytes=130
+2026-02-09 10:23:41.140 INFO  hb sent seq=140 bytes=233
+2026-02-09 10:24:11.147 INFO  hb sent seq=141 bytes=233
+2026-02-09 10:24:35.528 INFO  timer relayed candidate=c-7059 event=start bytes=107
+2026-02-09 10:24:41.147 INFO  hb sent seq=142 bytes=233
+2026-02-09 10:25:11.133 INFO  hb sent seq=143 bytes=233
+2026-02-09 10:25:41.160 INFO  hb sent seq=144 bytes=233
+2026-02-09 10:26:11.134 INFO  hb sent seq=145 bytes=233
+2026-02-09 10:26:41.126 INFO  hb sent seq=146 bytes=233
+2026-02-09 10:27:11.137 INFO  hb sent seq=147 bytes=233
+2026-02-09 10:27:41.154 INFO  hb sent seq=148 bytes=233
+2026-02-09 10:28:11.155 INFO  hb sent seq=149 bytes=233
+2026-02-09 10:28:41.132 INFO  hb sent seq=150 bytes=233
+2026-02-09 10:29:11.150 INFO  hb sent seq=151 bytes=233
+2026-02-09 10:29:27.099 INFO  timer relayed candidate=c-5981 event=start bytes=107
+2026-02-09 10:29:41.128 INFO  hb sent seq=152 bytes=233
+2026-02-09 10:29:50.047 INFO  timer relayed candidate=c-5597 event=complete bytes=131
+2026-02-09 10:30:11.147 INFO  hb sent seq=153 bytes=233
+2026-02-09 10:30:18.702 INFO  timer relayed candidate=c-3570 event=complete bytes=131
+2026-02-09 10:30:40.016 INFO  timer relayed candidate=c-6475 event=start bytes=107
+2026-02-09 10:30:41.155 INFO  hb sent seq=154 bytes=233
+2026-02-09 10:31:11.156 INFO  hb sent seq=155 bytes=233
+2026-02-09 10:31:16.408 INFO  timer relayed candidate=c-5192 event=complete bytes=131
+2026-02-09 10:31:41.131 INFO  hb sent seq=156 bytes=233
+2026-02-09 10:32:11.143 INFO  hb sent seq=157 bytes=233
+2026-02-09 10:32:41.135 INFO  hb sent seq=158 bytes=233
+2026-02-09 10:32:48.862 INFO  timer relayed candidate=c-6029 event=complete bytes=131
+2026-02-09 10:33:11.140 INFO  hb sent seq=159 bytes=233
+2026-02-09 10:33:35.178 INFO  timer relayed candidate=c-9737 event=start bytes=107
+2026-02-09 10:33:41.132 INFO  hb sent seq=160 bytes=233
+2026-02-09 10:33:46.650 INFO  timer relayed candidate=c-4421 event=start bytes=107
+2026-02-09 10:34:08.282 INFO  timer relayed candidate=c-9054 event=start bytes=107
+2026-02-09 10:34:11.154 INFO  hb sent seq=161 bytes=233
+2026-02-09 10:34:41.156 INFO  hb sent seq=162 bytes=233
+2026-02-09 10:35:11.146 INFO  hb sent seq=163 bytes=233
+2026-02-09 10:35:41.151 INFO  hb sent seq=164 bytes=233
+2026-02-09 10:36:11.152 INFO  hb sent seq=165 bytes=233
+2026-02-09 10:36:12.371 INFO  timer relayed candidate=c-2873 event=complete bytes=130
+2026-02-09 10:36:41.139 INFO  hb sent seq=166 bytes=233
+2026-02-09 10:36:50.316 INFO  timer relayed candidate=c-5597 event=start bytes=107
+2026-02-09 10:37:11.155 INFO  hb sent seq=167 bytes=233
+2026-02-09 10:37:41.134 INFO  hb sent seq=168 bytes=233
+2026-02-09 10:38:11.149 INFO  hb sent seq=169 bytes=233
+2026-02-09 10:38:34.311 INFO  timer relayed candidate=c-3457 event=complete bytes=131
+2026-02-09 10:38:41.127 INFO  hb sent seq=170 bytes=233
+2026-02-09 10:39:11.138 INFO  hb sent seq=171 bytes=233
+2026-02-09 10:39:41.145 INFO  hb sent seq=172 bytes=233
+2026-02-09 10:40:02.517 WARN  shutting down reason=signal
+2026-02-09 10:40:14.307 INFO  relay starting node=relay-01 build=346f844 listen=:7443
+2026-02-09 10:40:44.346 INFO  hb sent seq=1 bytes=229
+2026-02-09 10:41:14.324 INFO  hb sent seq=2 bytes=229
+2026-02-09 10:41:16.108 INFO  timer relayed candidate=c-7880 event=start bytes=107
+2026-02-09 10:41:44.336 INFO  hb sent seq=3 bytes=229
+2026-02-09 10:42:14.340 INFO  hb sent seq=4 bytes=230
+2026-02-09 10:42:44.341 INFO  hb sent seq=5 bytes=230
+2026-02-09 10:43:03.595 INFO  timer relayed candidate=c-3689 event=start bytes=107
+2026-02-09 10:43:14.332 INFO  hb sent seq=6 bytes=230
+2026-02-09 10:43:32.183 INFO  timer relayed candidate=c-4145 event=start bytes=107
+2026-02-09 10:43:44.340 INFO  hb sent seq=7 bytes=230
+2026-02-09 10:44:14.346 INFO  hb sent seq=8 bytes=230
+2026-02-09 10:44:44.347 INFO  hb sent seq=9 bytes=230
+2026-02-09 10:45:14.318 INFO  hb sent seq=10 bytes=231
+2026-02-09 10:45:32.369 INFO  timer relayed candidate=c-2551 event=start bytes=107
+2026-02-09 10:45:41.822 INFO  timer relayed candidate=c-9657 event=start bytes=107
+2026-02-09 10:45:44.336 INFO  hb sent seq=11 bytes=231
+2026-02-09 10:46:14.343 INFO  hb sent seq=12 bytes=231
+2026-02-09 10:46:23.331 INFO  timer relayed candidate=c-1724 event=start bytes=107
+2026-02-09 10:46:44.316 INFO  hb sent seq=13 bytes=231
+2026-02-09 10:47:14.339 INFO  hb sent seq=14 bytes=231
+2026-02-09 10:47:44.325 INFO  hb sent seq=15 bytes=231
+2026-02-09 10:48:14.322 INFO  hb sent seq=16 bytes=231
+2026-02-09 10:48:44.345 INFO  hb sent seq=17 bytes=231
+2026-02-09 10:49:00.777 INFO  timer relayed candidate=c-7885 event=start bytes=107
+2026-02-09 10:49:14.333 INFO  hb sent seq=18 bytes=231
+2026-02-09 10:49:15.655 INFO  timer relayed candidate=c-3900 event=start bytes=107
+2026-02-09 10:49:44.326 INFO  hb sent seq=19 bytes=231
+2026-02-09 10:50:04.503 INFO  timer relayed candidate=c-7885 event=complete bytes=129
+2026-02-09 10:50:14.315 INFO  hb sent seq=20 bytes=231
+2026-02-09 10:50:44.345 INFO  hb sent seq=21 bytes=231
+2026-02-09 10:51:14.331 INFO  hb sent seq=22 bytes=231
+2026-02-09 10:51:44.318 INFO  hb sent seq=23 bytes=231
+2026-02-09 10:52:08.547 INFO  timer relayed candidate=c-7191 event=start bytes=107
+2026-02-09 10:52:14.321 INFO  hb sent seq=24 bytes=231
+2026-02-09 10:52:44.339 INFO  hb sent seq=25 bytes=231
+2026-02-09 10:53:14.315 INFO  hb sent seq=26 bytes=231
+2026-02-09 10:53:44.330 INFO  hb sent seq=27 bytes=231
+2026-02-09 10:54:14.345 INFO  hb sent seq=28 bytes=231
+2026-02-09 10:54:31.046 INFO  timer relayed candidate=c-6430 event=start bytes=107
+2026-02-09 10:54:44.340 INFO  hb sent seq=29 bytes=231
+2026-02-09 10:55:14.348 INFO  hb sent seq=30 bytes=231
+2026-02-09 10:55:44.325 INFO  hb sent seq=31 bytes=231
+2026-02-09 10:56:14.326 INFO  hb sent seq=32 bytes=231
+2026-02-09 10:56:16.704 INFO  timer relayed candidate=c-4263 event=start bytes=107
+2026-02-09 10:56:21.085 INFO  timer relayed candidate=c-3451 event=start bytes=107
+2026-02-09 10:56:25.928 INFO  timer relayed candidate=c-9239 event=start bytes=107
+2026-02-09 10:56:44.339 INFO  hb sent seq=33 bytes=231
+2026-02-09 10:57:14.344 INFO  hb sent seq=34 bytes=232
+2026-02-09 10:57:20.801 INFO  timer relayed candidate=c-6430 event=complete bytes=130
+2026-02-09 10:57:44.255 INFO  timer relayed candidate=c-1562 event=start bytes=107
+2026-02-09 10:57:44.338 INFO  hb sent seq=35 bytes=232
+2026-02-09 10:58:14.320 INFO  hb sent seq=36 bytes=232
+2026-02-09 10:58:44.319 INFO  hb sent seq=37 bytes=232
+2026-02-09 10:59:14.343 INFO  hb sent seq=38 bytes=232
+2026-02-09 10:59:44.325 INFO  hb sent seq=39 bytes=232
+2026-02-09 11:00:14.343 INFO  hb sent seq=40 bytes=232
+2026-02-09 11:00:44.323 INFO  hb sent seq=41 bytes=232
+2026-02-09 11:01:14.347 INFO  hb sent seq=42 bytes=232
+2026-02-09 11:01:44.325 INFO  hb sent seq=43 bytes=232
+2026-02-09 11:02:14.345 INFO  hb sent seq=44 bytes=232
+2026-02-09 11:02:44.346 INFO  hb sent seq=45 bytes=232
+2026-02-09 11:03:14.335 INFO  hb sent seq=46 bytes=232
+2026-02-09 11:03:44.343 INFO  hb sent seq=47 bytes=232
+2026-02-09 11:04:02.003 INFO  timer relayed candidate=c-6324 event=start bytes=107
+2026-02-09 11:04:14.340 INFO  hb sent seq=48 bytes=232
+2026-02-09 11:04:32.742 INFO  timer relayed candidate=c-6324 event=complete bytes=129
+2026-02-09 11:04:44.321 INFO  hb sent seq=49 bytes=232
+2026-02-09 11:05:14.344 INFO  hb sent seq=50 bytes=232
+2026-02-09 11:05:44.327 INFO  hb sent seq=51 bytes=232
+2026-02-09 11:06:14.324 INFO  hb sent seq=52 bytes=232
+2026-02-09 11:06:26.447 INFO  timer relayed candidate=c-6430 event=start bytes=107
+2026-02-09 11:06:44.319 INFO  hb sent seq=53 bytes=232
+2026-02-09 11:07:14.338 INFO  hb sent seq=54 bytes=232
+2026-02-09 11:07:40.936 INFO  timer relayed candidate=c-9367 event=start bytes=107
+2026-02-09 11:07:44.349 INFO  hb sent seq=55 bytes=232
+2026-02-09 11:08:14.345 INFO  hb sent seq=56 bytes=232
+2026-02-09 11:08:28.002 INFO  timer relayed candidate=c-7191 event=complete bytes=130
+2026-02-09 11:08:44.316 INFO  hb sent seq=57 bytes=232
+2026-02-09 11:09:14.322 INFO  hb sent seq=58 bytes=232
+2026-02-09 11:09:20.348 INFO  timer relayed candidate=c-9054 event=start bytes=107
+2026-02-09 11:09:44.339 INFO  hb sent seq=59 bytes=232
+2026-02-09 11:10:04.399 INFO  timer relayed candidate=c-7880 event=complete bytes=131
+2026-02-09 11:10:14.337 INFO  hb sent seq=60 bytes=232
+2026-02-09 11:10:44.318 INFO  hb sent seq=61 bytes=232
+2026-02-09 11:11:14.333 INFO  hb sent seq=62 bytes=232
+2026-02-09 11:11:44.342 INFO  hb sent seq=63 bytes=232
+2026-02-09 11:12:14.334 INFO  hb sent seq=64 bytes=232
+2026-02-09 11:12:44.343 INFO  hb sent seq=65 bytes=232
+2026-02-09 11:13:14.318 INFO  hb sent seq=66 bytes=232
+2026-02-09 11:13:44.331 INFO  hb sent seq=67 bytes=232
+2026-02-09 11:14:14.342 INFO  hb sent seq=68 bytes=232
+2026-02-09 11:14:27.951 INFO  timer relayed candidate=c-4382 event=start bytes=107
+2026-02-09 11:14:44.326 INFO  hb sent seq=69 bytes=232
+2026-02-09 11:15:14.342 INFO  hb sent seq=70 bytes=232
+2026-02-09 11:15:29.688 INFO  timer relayed candidate=c-1114 event=start bytes=107
+2026-02-09 11:15:40.022 INFO  note relayed from=ops to=all bytes=159
+2026-02-09 11:15:44.321 INFO  hb sent seq=71 bytes=232
+2026-02-09 11:16:14.343 INFO  hb sent seq=72 bytes=232
+2026-02-09 11:16:20.238 INFO  timer relayed candidate=c-4382 event=complete bytes=130
+2026-02-09 11:16:26.468 INFO  timer relayed candidate=c-1562 event=complete bytes=131
+2026-02-09 11:16:44.332 INFO  hb sent seq=73 bytes=232
+2026-02-09 11:17:14.333 INFO  hb sent seq=74 bytes=232
+2026-02-09 11:17:44.327 INFO  hb sent seq=75 bytes=232
+2026-02-09 11:18:14.333 INFO  hb sent seq=76 bytes=232
+2026-02-09 11:18:26.219 INFO  timer relayed candidate=c-7880 event=start bytes=107
+2026-02-09 11:18:35.228 INFO  timer relayed candidate=c-4112 event=start bytes=107
+2026-02-09 11:18:44.347 INFO  hb sent seq=77 bytes=232
+2026-02-09 11:18:55.620 INFO  timer relayed candidate=c-9657 event=complete bytes=131
+2026-02-09 11:19:14.334 INFO  hb sent seq=78 bytes=232
+2026-02-09 11:19:20.614 INFO  timer relayed candidate=c-3014 event=start bytes=107
+2026-02-09 11:19:44.349 INFO  hb sent seq=79 bytes=232
+2026-02-09 11:20:14.315 INFO  hb sent seq=80 bytes=232
+2026-02-09 11:20:16.968 INFO  timer relayed candidate=c-9367 event=complete bytes=130
+2026-02-09 11:20:44.329 INFO  hb sent seq=81 bytes=232
+2026-02-09 11:21:14.336 INFO  hb sent seq=82 bytes=232
+2026-02-09 11:21:16.857 INFO  timer relayed candidate=c-9909 event=start bytes=107
+2026-02-09 11:21:44.327 INFO  hb sent seq=83 bytes=232
+2026-02-09 11:22:14.332 INFO  hb sent seq=84 bytes=232
+2026-02-09 11:22:44.329 INFO  hb sent seq=85 bytes=232
+2026-02-09 11:23:14.334 INFO  hb sent seq=86 bytes=232
+2026-02-09 11:23:35.848 INFO  timer relayed candidate=c-5564 event=start bytes=107
+2026-02-09 11:23:44.339 INFO  hb sent seq=87 bytes=232
+2026-02-09 11:24:14.349 INFO  hb sent seq=88 bytes=232
+2026-02-09 11:24:44.339 INFO  hb sent seq=89 bytes=232
+2026-02-09 11:25:14.343 INFO  hb sent seq=90 bytes=232
+2026-02-09 11:25:23.149 INFO  timer relayed candidate=c-5564 event=complete bytes=130
+2026-02-09 11:25:44.335 INFO  hb sent seq=91 bytes=232
+2026-02-09 11:26:14.320 INFO  hb sent seq=92 bytes=232
+2026-02-09 11:26:44.339 INFO  hb sent seq=93 bytes=232
+2026-02-09 11:27:14.333 INFO  hb sent seq=94 bytes=232
+2026-02-09 11:27:44.331 INFO  hb sent seq=95 bytes=232
+2026-02-09 11:28:14.334 INFO  hb sent seq=96 bytes=232
+2026-02-09 11:28:44.324 INFO  hb sent seq=97 bytes=232
+2026-02-09 11:29:10.913 INFO  timer relayed candidate=c-3900 event=complete bytes=131
+2026-02-09 11:29:14.345 INFO  hb sent seq=98 bytes=232
+2026-02-09 11:29:44.315 INFO  hb sent seq=99 bytes=232
+2026-02-09 11:30:14.343 INFO  hb sent seq=100 bytes=233
+2026-02-09 11:30:44.321 INFO  hb sent seq=101 bytes=233
+2026-02-09 11:31:14.336 INFO  hb sent seq=102 bytes=233
+2026-02-09 11:31:44.336 INFO  hb sent seq=103 bytes=233
+2026-02-09 11:32:14.340 INFO  hb sent seq=104 bytes=233
+2026-02-09 11:32:44.340 INFO  hb sent seq=105 bytes=233
+2026-02-09 11:33:14.319 INFO  hb sent seq=106 bytes=233
+2026-02-09 11:33:44.318 INFO  hb sent seq=107 bytes=233
+2026-02-09 11:34:14.335 INFO  hb sent seq=108 bytes=233
+2026-02-09 11:34:44.332 INFO  hb sent seq=109 bytes=233
+2026-02-09 11:35:14.332 INFO  hb sent seq=110 bytes=233
+2026-02-09 11:35:44.330 INFO  hb sent seq=111 bytes=233
+2026-02-09 11:36:13.594 INFO  timer relayed candidate=c-3900 event=start bytes=107
+2026-02-09 11:36:14.316 INFO  hb sent seq=112 bytes=233
+2026-02-09 11:36:44.341 INFO  hb sent seq=113 bytes=233
+2026-02-09 11:37:14.327 INFO  hb sent seq=114 bytes=233
+2026-02-09 11:37:14.402 INFO  timer relayed candidate=c-9618 event=start bytes=107
+2026-02-09 11:37:39.365 INFO  timer relayed candidate=c-6363 event=start bytes=107
+2026-02-09 11:37:44.322 INFO  hb sent seq=115 bytes=233
+2026-02-09 11:38:14.327 INFO  hb sent seq=116 bytes=233
+2026-02-09 11:38:44.334 INFO  hb sent seq=117 bytes=233
+2026-02-09 11:39:14.332 INFO  hb sent seq=118 bytes=233
+2026-02-09 11:39:44.332 INFO  hb sent seq=119 bytes=233
+2026-02-09 11:40:14.321 INFO  hb sent seq=120 bytes=233
+2026-02-09 11:40:44.339 INFO  hb sent seq=121 bytes=233
+2026-02-09 11:40:51.404 INFO  timer relayed candidate=c-9239 event=complete bytes=131
+2026-02-09 11:41:14.345 INFO  hb sent seq=122 bytes=233
+2026-02-09 11:41:44.324 INFO  hb sent seq=123 bytes=233
+2026-02-09 11:42:03.735 INFO  timer relayed candidate=c-4382 event=start bytes=107
+2026-02-09 11:42:14.328 INFO  hb sent seq=124 bytes=233
+2026-02-09 11:42:34.766 INFO  timer relayed candidate=c-1114 event=complete bytes=131
+2026-02-09 11:42:44.315 INFO  hb sent seq=125 bytes=233
+2026-02-09 11:43:06.058 INFO  timer relayed candidate=c-9657 event=start bytes=107
+2026-02-09 11:43:14.320 INFO  hb sent seq=126 bytes=233
+2026-02-09 11:43:44.341 INFO  hb sent seq=127 bytes=233
+2026-02-09 11:44:14.324 INFO  hb sent seq=128 bytes=233
+2026-02-09 11:44:44.320 INFO  hb sent seq=129 bytes=233
+2026-02-09 11:45:14.332 INFO  hb sent seq=130 bytes=233
+2026-02-09 11:45:43.480 INFO  timer relayed candidate=c-1724 event=complete bytes=131
+2026-02-09 11:45:44.331 INFO  hb sent seq=131 bytes=233
+2026-02-09 11:46:14.342 INFO  hb sent seq=132 bytes=233
+2026-02-09 11:46:44.321 INFO  hb sent seq=133 bytes=233
+2026-02-09 11:47:14.327 INFO  hb sent seq=134 bytes=233
+2026-02-09 11:47:34.218 INFO  timer relayed candidate=c-1562 event=start bytes=107
+2026-02-09 11:47:44.347 INFO  hb sent seq=135 bytes=233
+2026-02-09 11:48:14.339 INFO  hb sent seq=136 bytes=233
+2026-02-09 11:48:44.323 INFO  hb sent seq=137 bytes=233
+2026-02-09 11:49:14.338 INFO  hb sent seq=138 bytes=233
+2026-02-09 11:49:44.340 INFO  hb sent seq=139 bytes=233
+2026-02-09 11:50:14.341 INFO  hb sent seq=140 bytes=233
+2026-02-09 11:50:44.333 INFO  hb sent seq=141 bytes=233
+2026-02-09 11:51:14.335 INFO  hb sent seq=142 bytes=233
+2026-02-09 11:51:44.341 INFO  hb sent seq=143 bytes=233
+2026-02-09 11:52:14.321 INFO  hb sent seq=144 bytes=233
+2026-02-09 11:52:44.341 INFO  hb sent seq=145 bytes=233
+2026-02-09 11:52:45.108 INFO  timer relayed candidate=c-1259 event=start bytes=107
+2026-02-09 11:53:14.346 INFO  hb sent seq=146 bytes=233
+2026-02-09 11:53:44.327 INFO  hb sent seq=147 bytes=233
+2026-02-09 11:54:14.316 INFO  hb sent seq=148 bytes=233
+2026-02-09 11:54:44.327 INFO  hb sent seq=149 bytes=233
+2026-02-09 11:55:14.347 INFO  hb sent seq=150 bytes=233
+2026-02-09 11:55:28.192 INFO  timer relayed candidate=c-5321 event=start bytes=107
+2026-02-09 11:55:36.968 INFO  timer relayed candidate=c-4654 event=start bytes=107
+2026-02-09 11:55:44.331 INFO  hb sent seq=151 bytes=233
+2026-02-09 11:56:14.316 INFO  hb sent seq=152 bytes=233
+2026-02-09 11:56:44.342 INFO  hb sent seq=153 bytes=233
+2026-02-09 11:57:14.334 INFO  hb sent seq=154 bytes=233
+2026-02-09 11:57:44.331 INFO  hb sent seq=155 bytes=233
+2026-02-09 11:58:14.319 INFO  hb sent seq=156 bytes=233
+2026-02-09 11:58:18.943 INFO  timer relayed candidate=c-6324 event=start bytes=107
+2026-02-09 11:58:36.317 INFO  timer relayed candidate=c-4263 event=complete bytes=131
+2026-02-09 11:58:44.338 INFO  hb sent seq=157 bytes=233
+2026-02-09 11:59:02.267 INFO  timer relayed candidate=c-4112 event=complete bytes=131
+2026-02-09 11:59:14.319 INFO  hb sent seq=158 bytes=233
+2026-02-09 11:59:44.342 INFO  hb sent seq=159 bytes=233
+2026-02-09 11:59:55.441 INFO  timer relayed candidate=c-5343 event=start bytes=107
+2026-02-09 12:00:14.318 INFO  hb sent seq=160 bytes=233
+2026-02-09 12:00:34.038 INFO  timer relayed candidate=c-1259 event=complete bytes=130
+2026-02-09 12:00:44.324 INFO  hb sent seq=161 bytes=233
+2026-02-09 12:01:14.345 INFO  hb sent seq=162 bytes=233
+2026-02-09 12:01:44.330 INFO  hb sent seq=163 bytes=233
+2026-02-09 12:02:03.572 INFO  timer relayed candidate=c-3765 event=start bytes=107
+2026-02-09 12:02:14.336 INFO  hb sent seq=164 bytes=233
+2026-02-09 12:02:44.332 INFO  hb sent seq=165 bytes=233
+2026-02-09 12:02:53.524 INFO  timer relayed candidate=c-7885 event=start bytes=107

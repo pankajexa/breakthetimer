@@ -1,0 +1,33 @@
+{
+  "title": "Break the Timer",
+  "build": "pilot-1",
+  "modules": [
+    {"id": "start-here", "phase": "0 Start here", "title": "Start here", "path": "start-here/README.md", "minutes": 10,
+     "check": {"kind": "read"}},
+
+    {"id": "setup", "phase": "1 Learn", "title": "01 Setup", "path": "learn/01-setup/README.md", "minutes": 20,
+     "check": {"kind": "setup"}},
+    {"id": "go-basics", "phase": "1 Learn", "title": "02 Go basics", "path": "learn/02-go-basics/README.md", "minutes": 45,
+     "check": {"kind": "exercises", "pkg": "./learn/02-go-basics/..."}},
+    {"id": "bytes", "phase": "1 Learn", "title": "03 Bytes and formats", "path": "learn/03-bytes-and-formats/README.md", "minutes": 40,
+     "check": {"kind": "exercises", "pkg": "./learn/03-bytes-and-formats/..."}},
+    {"id": "aes-gcm", "phase": "1 Learn", "title": "04 AES-GCM and nonces", "path": "learn/04-aes-gcm-and-nonces/README.md", "minutes": 60,
+     "check": {"kind": "exercises", "pkg": "./learn/04-aes-gcm-and-nonces/..."}},
+    {"id": "randomness", "phase": "1 Learn", "title": "05 Randomness", "path": "learn/05-randomness/README.md", "minutes": 30,
+     "check": {"kind": "exercises", "pkg": "./learn/05-randomness/..."}},
+    {"id": "code-logs-history", "phase": "1 Learn", "title": "06 Code, logs and history", "path": "learn/06-code-logs-history/README.md", "minutes": 40,
+     "check": {"kind": "notes", "section": "Warm-up"}},
+
+    {"id": "stage1", "phase": "2 Challenge", "title": "Stage 1: relay-01", "path": "challenge/stage1/BRIEF.md", "minutes": 120,
+     "check": {"kind": "solution", "solution": "./solutions/stage1", "opens": "stage2"}},
+    {"id": "stage2", "phase": "2 Challenge", "title": "Stage 2: edge-02", "path": "challenge/stage2/BRIEF.md", "minutes": 150,
+     "locked_until": "stage2",
+     "check": {"kind": "solution", "solution": "./solutions/stage2", "opens": "bonus"}},
+    {"id": "bonus", "phase": "2 Challenge", "title": "Bonus", "path": "challenge/bonus/BONUS.md", "optional": true,
+     "locked_until": "bonus",
+     "check": {"kind": "read"}},
+
+    {"id": "explain", "phase": "3 Explain", "title": "Explain and submit", "path": "explain/README.md", "minutes": 45,
+     "check": {"kind": "explain"}}
+  ]
+}
